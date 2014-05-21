@@ -4,7 +4,7 @@ Vaalien ylläpitäjän kirjautuminen tapahtuu www.nettisivusi.com/administrator/
 
 Äänestysjärjestelmän valintoihin pääsee valitsemalla ylävalikosta Komponentit (tai Components jos kieli on englanti). Sieltä valitaan Joomelection jonka jälkeen avautuu lisävalikko jossa näkyy linkit vaalijärjestelmän päänäkymiin:
 
-* 6.2 Vaalit
-* 6.3 Ehdokaslistat
-* 6.4 Ehdokkaat
-* 6.5 Äänestäjät 
+* 6.2 [[Vaalit]]
+* 6.3 [[Ehdokaslistat]]
+* 6.4 [[Ehdokkaat]]
+* 6.5 [[Äänestäjät]]
