@@ -9,7 +9,7 @@ Ensimmäinen ja tärkein asia www-äänestysjärjestelmän tietoturvaa pohdittae
 * Entä jos järjestelmä laskee vaalin tuloksen väärin?
 * Entä jos mistään edellisistä virheistä ei jää mitään todisteita? 
 
-Kaikki nämä uhkakuvat voivat toteutua jos käyttää tätä äänestysjärjestelmää. Tämän takia suosittelen että vaalit järjestetään normaalina ei-sähköisenä vaalia aina kun se vain on mahdollista! Klassisessa vaalitavassa äänestäjä voi seurata ja valvoa äänestystapahtumaa sekä yksityisyydensuojaansa. Sähköisaessä vaalissa äänestäjän pitää vain luottaa vaalin järjestäjän väitteisiin vaalin toteutumisen oikeellisuudesta. Lisää tietoa sähköisen vaalin ongelmista voit lukea Electronic Frontier Finland ry - EFFI:n kotisivujen Sähköäänestys-FAQ -osiosta. EFFI riippumaton asiantuntijaelin ja sillä on parhaat tiedot sähköisen äänestämisen ongelmista. Lue tuo Sähköäänestys-FAQ ennen kuin käytät tätä äänestysjärjestelmää!
+Kaikki nämä uhkakuvat voivat toteutua jos käyttää tätä äänestysjärjestelmää. Tämän takia suosittelen että vaalit järjestetään normaalina ei-sähköisenä vaalia aina kun se vain on mahdollista! Klassisessa vaalitavassa äänestäjä voi seurata ja valvoa äänestystapahtumaa sekä yksityisyydensuojaansa. Sähköisaessä vaalissa äänestäjän pitää vain luottaa vaalin järjestäjän väitteisiin vaalin toteutumisen oikeellisuudesta. Lisää tietoa sähköisen vaalin ongelmista voit lukea Electronic Frontier Finland ry - EFFI:n kotisivujen [Sähköäänestys-FAQ](http://www.effi.org/sahkoaanestys-faq.html) -osiosta. EFFI riippumaton asiantuntijaelin ja sillä on parhaat tiedot sähköisen äänestämisen ongelmista. Lue tuo Sähköäänestys-FAQ ennen kuin käytät tätä äänestysjärjestelmää!
 
 Jos näistä uhkakuvista huolimatta haluat kokeilla onneasi sähköisen äänestyksen maailmassa niin lue tämä tietoturvaa käsittelevä osio kokonaisuudessaan ja seuraa annettuja ohjeita. Tietoturvakysymyksiä ei koskaan pidä ottaa leikiten, ei varsinkaan vaalien kohdalla. Tämä sivu antaa hyvät perusohjeet tietoturvan portaittaiseen rakentamiseen mutta se ei takaa vaalien tietoturvaa. Minä hetkenä hyvänsä käytetyistä tekniikoista voi löytyä tietoturva-aukko jota voidaan hyödyntää jo tuntien päästä aukomn löytymisestä. Tällöin vaalin luotettavuus on menetetty. Kuten sanottu, sähköisessä vaalissa on aina olemassa katastrofin riski.
 
@@ -75,4 +75,4 @@ Valitse siis äänestäjän tunnukset niin ettei niitä voi arvata. Suositeltu t
 
 ## 2.7 Loppupäätelmä
 
-Lue tämä sivu vielä uudestaan ja jos silti haluat järjestää sähköiset vaalit juuri tällä järjestelmällä niin siirry osioon 3. Tekniset vaatimukset ja sen jälkeen osioon 4. Asennus. 
+Lue tämä sivu vielä uudestaan ja jos silti haluat järjestää sähköiset vaalit juuri tällä järjestelmällä niin siirry osioon [[Tekniset vaatimukset]] ja sen jälkeen osioon [[Asennus]]. 
