@@ -1,6 +1,6 @@
 Tämä www-äänestysjärjestelmä mahdollistaa pienimuotoisten vaalien järjestämisen Internetissä jolloin äänestys tapahtuu WWW-selaimella. Tämä äänestysjärjestelmäohjelmisto käyttämiseen tarvitaan www-palvelin jolla ohjelmaa suoritetaan. Vaalin järjestäjän on itse hankittava tarvittava palvelintila. Palvelintilan vaatimuksista lisää äänestysjärjestelmän dokumentaation osiossa [[Tekniset vaatimukset]]
 
-Tämä vaalijärjestelmä on tarkoitettu pienimuotoisten vaalien järjestämiseen (muutama tuhat äänestäjää). KOhderyhmänä ovat lähinnä järjestöt joissa tarvitaan apua valtuuston, edustajiston tai muun vastaavan toimielimen valintaan.
+Tämä vaalijärjestelmä on tarkoitettu pienimuotoisten vaalien järjestämiseen (muutama tuhat äänestäjää). Kohderyhmänä ovat lähinnä järjestöt joissa tarvitaan apua valtuuston, edustajiston tai muun vastaavan toimielimen valintaan.
 
 Vaalin peruskäsitteet ovat samat sähköisessä vaalissa kuin perinteisessäkin vaalissa. Kaikki vaalin järjestämiseen tarvittavat tiedot syötetään järjestelmään www-käyttöliittymän kautta. Tähän käyttöliittymään on pääsy vain vaalin järjestäjällä. Vaalin järjestämistä varten tarvitaan siis seuraavat tiedot:
 
