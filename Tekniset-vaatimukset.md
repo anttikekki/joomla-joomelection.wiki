@@ -1,0 +1,11 @@
+Äänestysjärjestelmä on rakennettu Joomla! version 3 www-julkaisujärjestelmän päälle. Tämän seurauksena äänestysjärjestelmällä on pääosin [samat järjestelmävaatimukset](http://docs.joomla.org/J3.x:Installing_Joomla!) kuin Joomla! 3 versiolla. WWW-palvelintilassa pitää olla seuraavat tekniikat:
+
+* PHP versio 5.3.10 tai uudempi.
+  - Sähköpostin lähetykseen käytetään PHP:n mail()-funktiota joka vaatii Windows-palvelimella toimiakseen yhteyden olemassolevaan sähköpostipalvelimeen. Joomlan asetuksissa pitää asettaa oikea SMTP-palvelimen osoite ja portti. Webhotelleissa tämä palvelu on yleensä jo valmiina. Linux-palvelin osaa itse lähettä sähköposteja. 
+* MySQL versio 5.1 tai uudempi (yksi MySQL tietokanta). 
+* Mieluiten Apache www-palvelin, versio 2.x tai uudempi. Myös Microsoft IIS ja Nginx käy mutta äänestysjärjestelmää ei ole testattu sillä.
+* Joomla! 3 vaatii noin 50 megatavua levytilaa. Enemmän tarvitaan mm. ehdokaskuviin.
+* Riittävästi siirtokaistaa tietoliikennettä varten (mieluiten vähintään 5-10 gigatavua kuukaudessa). Tämän tarpeen voi laskea äänestäjien määrän ja sivun tiedostokoon mukaan. Itse HTML-koodi ei vie kuin ehkä max. 0,1 megatavua per sivulataus mutta esim. 30 pientä valokuvaa voi viedä jo 0,5 megaa. Tällöin yksi sivulataus vie kaistaa siirrettävän datan verran eli 0,6 megatavua x 2000 äänestäjää = 1200 megaa = 1,2 gigaa. Huomioi että yksi äänestäjää lataa sivua monta kertaa ja että sivuilla käy muitakin kuin äänestäjiä. Tällöin päästään helposti 10 gigaan.
+* Tietoturva-asetukset kuntoon! Lue aluksi tämän dokumentin osio [tietoturvasta](https://github.com/anttikekki/joomla-joomelection/wiki/Tietoturva) ja sen jälkeen Joomlan [tietoturvaohjeet](http://docs.joomla.org/Joomla_Administrators_Security_Checklist). 
+
+Vaikka äänestysjärjestelmä asentuu mihin tahansa Joomla 3 asennukseen komponentiksi, on oma Joomla 3 installaatio suositeltava koska äänestysjärjestelmä käyttää Joomlan käyttäjähallintaa äänestäjien hallinnointiin. Tämä saattaa sekoittaa aiempia käytäntöjä sivuston rekisteröityjen käyttäjien suhteen. 
