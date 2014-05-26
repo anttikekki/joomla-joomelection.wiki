@@ -64,14 +64,14 @@ Tieto | Turvallisuus
 Opiskelijanumero | Suhteellisen heikko turvallisuus. Opiskelijanumeroa ja nimeähän ei saisi esittää samassa paikassa mutta joskus tällaisia tenttituloslistoja näkee
 Syntymäaika | Heikko turvallisuus. Tämänhän saa monen kohdalta selville jo Facebook-profiilista.
 Henkilötunnus | Hyvä turvallisuus. Tätä on vaikeampi saada selville mutta tämän tallentamiseen liittyy yksityisyysriskejä. Onko vaalin järjestäjällä edes lupaa säilyttää henkilötunnuksia reksisterissä? Entä jos joku murtautuu järjestelmään ja varastaa nämä tiedot?
-Opiskelijakortin numero | Suhteellisen hyvä turvallisuus. Tätä numeroa käytetään harvoin muisaa järjestelmissä tai lomakkeissa kuin opiskelijakunnan omissa.
-Satunnainen tieto | Satunnaisesti generoitu tieto on turvallisuudeltaan paras. Äänestysjärjestelmää voi pyytä generoimaan satunnaisen salasanan jolloin se on tyyliä Hd6b9Hjr, eli mahdoton arvata. Tämä on suositeltu tapa!
+Opiskelijakortin numero | Suhteellisen hyvä turvallisuus. Tätä numeroa käytetään harvoin muissa järjestelmissä tai lomakkeissa kuin opiskelijakunnan omissa.
+Satunnainen tieto | Satunnaisesti generoitu tieto on turvallisuudeltaan paras. Äänestysjärjestelmää voi pyytä generoimaan satunnaisen salasanan jolloin se on tyyliä Hd6b9Hjr, eli se on hyvin vaikea arvata. Tämä on suositeltu tapa!
 
-Valitse siis äänestäjän tunnukset niin ettei niitä voi arvata. Suositeltu tapa on käyttää äänestysjärjestelmän toimintoa avuksi generoida satunnaisen salasanan ja lähewttämän sen sähköpostilla äänestäjälle.
+Valitse siis äänestäjän tunnukset niin ettei niitä voi arvata. Suositeltu tapa on käyttää äänestysjärjestelmän toimintoa avuksi generoida satunnaisen salasanan ja lähettämän sen sähköpostilla äänestäjälle.
 
 **Äänestyspäätös**
 
-Äänestyspäätös kerrotaan järjestelmälle klikkaamalla linkkiä valitun ehdokkaan kohdalla. Tämä linkki siis pitää sisällään äänestyspäätöksen. Linkin parametrina oleva tieto on sekoitettu niin että se on luku johon on laskettu yhteen ehdokkaan id-numero ja äänestäjän id-numero. Nämä kummatkin tiedot ovat vain äänestysjärjestelmän tiedossa eikä niitä saa selville äänestyskäyttöliittymän kautta. Tämä laskettu summa saattaa olla esim 405. Järjestelmä tietää äänestettäessä äänestäjän id-numeron (tässä tapauksessa 381) jolloin vähennyslaskussa jää jäljelle luku 24. Tämä on ehdokkaan id-numero. tämä sekoitustapa ei ole aito salakirjoitus mutta se estää silti äänestyspäätöksen selvillesaannin koska jokaisella äänestäjällä on yksilöllinen id-numero.
+Äänestyspäätös kerrotaan järjestelmälle klikkaamalla linkkiä valitun ehdokkaan kohdalla. Tämä linkki siis pitää sisällään äänestyspäätöksen. Linkin parametrina oleva tieto on sekoitettu niin että se on luku johon on laskettu yhteen ehdokkaan id-numero ja äänestäjän id-numero. Tämä laskettu summa saattaa olla esim 405. Järjestelmä tietää äänestettäessä äänestäjän id-numeron (tässä tapauksessa 381) jolloin vähennyslaskussa jää jäljelle luku 24. Tämä on ehdokkaan id-numero. Tämä sekoitustapa ei ole aito salakirjoitus mutta se estää silti äänestyspäätöksen helpon selvillesaannin koska jokaisella äänestäjällä on yksilöllinen id-numero.
 
 ## 2.7 Loppupäätelmä
 
