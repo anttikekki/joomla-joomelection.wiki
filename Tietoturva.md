@@ -63,7 +63,7 @@ Tieto | Turvallisuus
 ------|-------------
 Opiskelijanumero | Suhteellisen heikko turvallisuus. Opiskelijanumeroa ja nimeähän ei saisi esittää samassa paikassa mutta joskus tällaisia tenttituloslistoja näkee
 Syntymäaika | Heikko turvallisuus. Tämänhän saa monen kohdalta selville jo Facebook-profiilista.
-Henkilötunnus | Hyvä turvallisuus. Tätä on vaikeampi saada selville mutta tämän tallentamiseen liittyy yksityisyysriskejä. Onko vaalin järjestäjällä edes lupaa säilyttää henkilötunnuksia rweksisterissä? Entä jos joku murtautuu järjestelmään ja varastaa näm ätiedot?
+Henkilötunnus | Hyvä turvallisuus. Tätä on vaikeampi saada selville mutta tämän tallentamiseen liittyy yksityisyysriskejä. Onko vaalin järjestäjällä edes lupaa säilyttää henkilötunnuksia reksisterissä? Entä jos joku murtautuu järjestelmään ja varastaa näm ätiedot?
 Opiskelijakortin numero | Suhteellisen hyvä turvallisuus. Tätä numeroa käytetään harvoin muisaa järjestelmissä tai lomakkeissa kuin opiskelijakunnan omissa.
 Satunnainen tieto | Satunnaisesti generoitu tieto on turvallisuudeltaan paras. Äänestysjärjestelmää voi pyytä generoimaan satunnaisen salasanan jolloin se on tyyliä Hd6b9Hjr, eli mahdoton arvata. Tämä on suositeltu tapa!
 
