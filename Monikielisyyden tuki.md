@@ -14,4 +14,10 @@ Lisäosat -> Kielten hallinta -> Sisällön kielet. Lisää asennettuja kielipak
 Lisäosat -> Liitännäisten hallinta. Etsi "Järjestelmä - Kielen suodatus" ja "Järjestelmä - Kielikoodi" ja ota ne käyttöön.
 
 ### 4. Aktivoi kielen vaihtaja julkiselle sivustolle
-Lisäosat -> Moduulien hallinta. Lisää "Kielen vaihtaja" moduuli ja julkaise se.
+Lisäosat -> Moduulien hallinta -> Sivusto. Lisää "Kielen vaihtaja" moduuli ja julkaise se.
+
+### 5. Luo valikot
+Oletuksena Joomlassa on valmiina yksi päävalikko. Monikielisyydessä tarvitaan yksi valikko per kieli ja sen lisäksi yleinen päävalikko jonka kieltä ei ole valittu. Eli jos kielinä on en-GB ja fi-FI niin valikoiksi tarvitaan:
+1. Yleisvalikko (ei valittua kieltä)
+2. Valikko FI (kieli fi-FI)
+3. Valikko EN (kieli en-GB)
