@@ -9,7 +9,7 @@ Vaalit-osion päänäkymässä näkyy lista kaikista luoduista vaaleista. Listan
 * **Tulokset**: Linkki vaalien tulossivulle.
 * **Julkaistu**: Näkyykö vaali julkisella sivustolla? 
 
-Tässä näkymässä on oikeassa yläreunassa vaalien hallintapainikkeet:
+Tässä näkymässä on vasemmassa yläreunassa vaalien hallintapainikkeet:
 
 * **Poista**: poistaa valitun vaalin tai vaalit. Vaalin valinta tehdään listauksen vasemman reunan boxeilla.
 * **Muokkaa**: Avaa valitun vaalin muokkausnäkymän. Sama näkymä avautuu myös klikkaamalla listasta vaalin nimeä.
