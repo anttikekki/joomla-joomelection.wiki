@@ -9,3 +9,4 @@
  - 6.4 [[Ehdokkaat]]
  - 6.5 [[Äänestäjät]]
 7. [[Äänestyskäyttöliittymä]]
+8. [[Monikielisyyden tuki]]
