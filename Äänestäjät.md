@@ -1,10 +1,10 @@
-Äänestäjät-osiossa näkyy lista kaikisa äänestäjistä. Listassa on seuraavat tiedot äämestäjästä:
+Äänestäjät-osiossa näkyy lista kaikisa äänestäjistä. Listassa on seuraavat tiedot äänestäjästä:
 
 * **Nimi**
 * **Käyttäjätunnus**: tunnus jolla kirjaudutaan äänestysnäkymään
 * **Sähköposti**: äänestäjän sähköpostisoite johon käyttäjätunnuksen ja salanan voi lähettää
 * **Tunnukset lähetetty sähköpostiin?**: onko äänestäjälle lähetetty äänestystunnuksia tämän järjestelmän kautta?
-* **Äänestänyt**: onko äänewstäjä äänestänyt tässä vaalissa? Näytettävä vaali valitaan listausnäkymän oikean yläreunan Valitse vaali jonka äänestysstatus äänestäjälle näytetään-alasvetovalikosta. 
+* **Äänestänyt**: onko äänestäjä äänestänyt tässä vaalissa? Näytettävä vaali valitaan listausnäkymän oikean yläreunan "Valitse vaali jonka äänestysstatus äänestäjälle näytetään" -alasvetovalikosta. 
 
 Jokaisella äänestäjällä on oikeus äänestää jokaisessa syötetyssä vaalissa. Äänestäjät ovat siis järjestelmäkohtaisia, ei vaalikohtaisia.
 
@@ -21,6 +21,7 @@ Jokaisella äänestäjällä on oikeus äänestää jokaisessa syötetyssä vaal
 * **Sähköposti**: Äänestäjän sähköpostiosoite. Täytyy olla yksiöllinen jokaisella äänestäjällä. Sähköpostiosoite on syötettävä vaikka sitä ei käytettäisikään. Jos et aio lähettää postia äänestäjille, voi keksiä sähköpostisoitteet kunhan ne ovat oikean muotoisia: esimerkiksi testi1@testi.tt, testi2@testi.tt jne.
 * **Salasana**: Salasana syötetään äänestyssivulle kirjautuessa. Ei tarvitse olla yksilöllinen.
 * **Lähetä käyttäjätunnukset käyttäjän sähköpostiin?**: Jos haluat niin äänestäjän tiedot voidaan lähettää tämän sähköpostiin tallennettaessa. Käytettävä vaali pitää valita sen takia että lähetettävän sähköpostin tekstisisältö päätetään vaalin muokkausnäkymässä kohdassa Äänestäjälle lähetettävä sähköpostiviesti. 
+* **Kieli**: Käyttäjän kieli. Tämä vaikuttaa salasanasähköpostin kieleen jota käytetään.
 
 HUOM! Äänestäjän salasanaa ei tallenneta tietokantaa selkokielisena vaan salattuna niin ettei sitä enää koskaan saa selville. Tämä on tietoturvaominaisuus jolla varmistetaan ettei kukaan saa tietomurrossakaan tunnuksia selville. Jos haluat lähettää sähköpostilla tunnukset äänestäjälle, sinun on aina syötettävä äänestäjälle uusi salasana. Muuten sähköpostissa näkyy käyttökelvoton salakirjoitusasu salasanasta.
 
@@ -28,20 +29,20 @@ HUOM! Äänestäjän salasanaa ei tallenneta tietokantaa selkokielisena vaan sal
 
 Äänestäjiä pystyy lisäämään ryhmässä lataamalla valmiiksi luodun listan vaalijärjestelmään. Tiedosto pitää olla CSV-muodossa.
 
-Excelin .xls-muotoa ei tueta koska PHP-ohjelmoinympäristössä ei ole tarpeeksi luotettavaa tekniikkaa lukea Excelin omaa .xls-tiedostomuotoa. Tämä johtuu siitä että CSV on tekstimuotoinen formaatti, eli .csv-tiedoston voi avata tekstieditoriin. Excelin .xls-tiedosto taas on binäärimuotoista dataa jolloin sen lukeminen paljon hankalampaa. Lisäksi .xls on suljettu formaatti jonka rakenteen saa selville vain maksalla tiedosta Microsoftille tai itse tutkimalla. Tämän takia tässä ohjelmassa on vain CSV-tuki. Tämä ei muuta ohjeelman käyttöä koska Excelistä pystyy tallentamaan tiedot CSV-muodossa valitsemalla tiedostomuodoksi CSV tallennusikkunassa.
+Excelin vanhaa .xls-muotoa eikä uutta .xlsx-muoto ei tueta koska PHP-ohjelmoinympäristössä ei ole tarpeeksi luotettavaa tekniikkaa lukea Excel-tiedostoja. Excelistä pystyy tallentamaan tiedot CSV-muodossa valitsemalla tiedostomuodoksi CSV tallennusikkunassa.
 
 CVS-tiedotossa pitää olla äänestäjän tiedot peräkkäisissä sarakkeissa seuraavassa järjestyksessä (sarakenimiä ei saa olla tiedostossa):
 
-Äänestäjän nimi | Käyttäjätunnus | Salasana | Sähköpostiosoite
-----------------|----------------|----------|------------------
-Matti Meikäläinen | mattimeikalainen | salasana1 | matti@meikalainen.fi
+Äänestäjän nimi | Käyttäjätunnus | Salasana | Sähköpostiosoite | Kieli (vapaaehtoinen)|
+----------------|----------------|----------|------------------|----------------------|
+Matti Meikäläinen | mattimeikalainen | salasana1 | matti@meikalainen.fi | fi-FI |
 
 Muista että käyttäjänimi ja sähköposti täytyy olla yksilöllisiä.
 
-Äänestäjien ryhmälisäykseen pääsee valitsemalla äänestäjien listausnäkymässä oikeasta yläpalkista valinnan Tuo äänestäjiä. Aukeutuvassa näkymässä syötetään seuraavat tiedot:
+Äänestäjien ryhmälisäykseen pääsee valitsemalla äänestäjien listausnäkymässä yläpalkista valinnan Tuo äänestäjiä. Aukeutuvassa näkymässä syötetään seuraavat tiedot:
 
 * **Tiedostonimi**: Hae CSV-tiedosto koneen kovalevyltä.
-* **CSV-tiedoston sarake-erotinmerkki**: CSV-tiedosto on tallennettu muodossa sarake1;sarake2:sarake3 jne. Sarakkeita erottava erotinmerkki on joko pilkku (,) tai puolipiste (;). Excelissä tallennettaessa erotinmerkki on aina puolipiste. Oikean erotinmerkin voi tarkistaa CSV-tiedostosta avaamalla sen esim. tekstieditoriin.
+* **CSV-tiedoston sarake-erotinmerkki**: CSV-tiedosto on tallennettu muodossa sarake1;sarake2:sarake3 jne. Sarakkeita erottava erotinmerkki on joko pilkku (,) tai puolipiste (;). Excelissä tallennettaessa erotinmerkki on aina puolipiste. Oikean erotinmerkin voi tarkistaa CSV-tiedostosta avaamalla sen tekstieditoriin.
 * **Luo satunnainen salasana äänestäjille?**: Järjestelmä voi automaattisesti keksiä äänestäjille salasanan tuontivaiheessa. Tämä on kätevä tapa luoda turvalliset salasanat äänestäjille. Haittapuolena on että tunnukset pitää lähettää sähköpostilla äänestäjille.
 * **Lähetä käyttäjätunnukset käyttäjän sähköpostiin?** : Tämän toiminnon avulla voit lähettää tunnukset suoraan äänestäjän sähköpostiin kaikkien tiedostosta tuotavien äänestäjien kohdalla. Toiminto on identtinen kuin yksittäistä äänestäjää luodessa. 
 
