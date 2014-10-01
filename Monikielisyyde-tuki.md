@@ -1,0 +1,3 @@
+Kaikista äänestäjälle näkyvistä teksimuotoisista tiedoista voi tallentaa eri kieliversiot. Vaalin, ehdokaslistan ja ehdokkaan tiedoissa on jokaisen tekstikentän vieressä kielivalinta, jota vaihtamalla voi syöttää tekstit eri kielelille. Ne kaikki tallentuvat normaalin tallennuksen yhteydessä.
+
+Käytettävissä olevien kielien valikoima riippuu Joomlaan asennetuista kielipaketeista. Ne näkee Lisäosar -> Kielten hallinta -näkymästä.
