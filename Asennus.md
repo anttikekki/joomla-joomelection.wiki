@@ -10,7 +10,7 @@ Asennuksen onnistuinen vaatii että luvussa 3 kuvattu vaadittava tekinen ympäri
   * Syötä tietokannan tiedot. Esimerkkidataa ei kannata asentaa.
   * Asennuksen jälkeen poista /install-hakemisto
   * Joomlan asennus on valmis. 
-* Asenna haluamasi lisäkielet. Suomi-käännös julkiselle sivustolle ja ylläpito-osioon löytyy osoitteesta [joomla.fi](http://www.joomla.fi/tiedostot/cat_view/19-joomla-3-x-tiedostot/20-kielitiedosto-joomla-3-x)-sivustolta. Kielipaketit asennetaan Joomlaan Lisäosat->Lisäosien hallinta -valikon kautta. Haluttu kieli pitää myös muistaa ottaa käyttöön Järjestelmä->Ohjauspaneeli->Kielten hallinta -valikosta. Vain yksi kieli voi olla kerralla aktiivinen.
+* Asenna haluamasi lisäkielet jos haluat että vaalijärjestelmä näkyy useammalla kielellä. Lue ohjeet moniekielisyyden tuen lisäämiseen sivustolle: [[Monikielisyyden tuki]].
 
 ## 4.2 Joomlan konfgurointi
 
@@ -24,7 +24,5 @@ Mene Joomlan admistrator näkymään ja siellä Järjestelmä->Sivuston asetukse
 ## 4.3 Äänestysjärjestelmän asennus
 
 * Asenna Äänestysjärjestelmä zip-paketista saman asennusnäkymän kautta kuin kielet osiossa 4.1. Äänestysjärjestelmäkomponentin voit ladata sen [kotisivuilta](https://github.com/anttikekki/joomla-joomelection/)
-* Luo sivupalkkiin linkki äänestysjärjestelmään Valikot->Main menu -näkymässä. Linkitä se Joomelection -nimiseen näkymään.
-* Varmista että Login form -moduuli näkyy sivupalkissa. Login näkymän otsikkoa, tekstiä ja kuvaa voi muuttaa Lisäosat->Moduulien hallinta -valikossa. Seuraavat asetukset kannattaa asettaa:
-  * Kirjaudu-näytön uudelleenohjaus URL: minne käyttäjä ohjataan kirjautumisen jälkeen. Tähän kannattaa laittaa äänestysjärjestelmän sivupallkilinkin osoite.
-  * Kirjaudu-näytön kuvausteksti: tähän kannattaa tieto siitä mistä kirjautumistunnukset löytyy ja mihin voi ottaa yhteyttä ongelmatilanteissa.
+* Luo sivupalkkiin linkki äänestysjärjestelmään Valikot->Main menu -näkymässä. Linkitä se Joomelection -nimiseen näkymään. Lue myös ohjeet moniekielisyyden tuen lisäämiseen sivustolle: [[Monikielisyyden tuki]].
+* Varmista että Login form -moduuli näkyy sivupalkissa (oletus Joomlassa). Login näkymän otsikkoa, tekstiä ja kuvaa voi muuttaa Lisäosat -> Moduulien hallinta -valikossa.
