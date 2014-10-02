@@ -1,6 +1,6 @@
 Kaikista äänestäjälle näkyvistä teksimuotoisista tiedoista voi tallentaa eri kieliversiot. Vaalin, ehdokaslistan ja ehdokkaan tiedoissa on jokaisen tekstikentän vieressä kielivalinta, jota vaihtamalla voi syöttää tekstit eri kielelille. Ne kaikki tallentuvat normaalin tallennuksen yhteydessä.
 
-Käytettävissä olevien kielien valikoima riippuu Joomlaan asennetuista kielipaketeista. Ne näkee Lisäosat -> Kielten hallinta -näkymästä.
+Käytettävissä olevien kielien valikoima riippuu Joomlaan asennetuista kielipaketeista. Ne näkee Lisäosat -> Kielten hallinta -näkymästä. JoomElectionin mukana tulee käyttöliittymän käännöstekstit vain suomeksi ja englanniksi. Muilla kielillä näytetään englanninkieliset tektit käyttöliittymän toiminnoille mutta itse vaalien ja ehdokkaiden tiedoista valitun kielen mukainen data.
 
 ## Monikielisyyden tuen aktivointi Joomlassa
 
