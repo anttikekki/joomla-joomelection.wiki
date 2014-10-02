@@ -18,6 +18,15 @@ Lisäosat -> Moduulien hallinta -> Sivusto. Lisää "Kielen vaihtaja" moduuli ja
 
 ### 5. Luo valikot
 Oletuksena Joomlassa on valmiina yksi päävalikko. Monikielisyydessä tarvitaan yksi valikko per kieli ja sen lisäksi yleinen päävalikko jonka kieltä ei ole valittu. Eli jos kielinä on en-GB ja fi-FI niin valikoiksi tarvitaan:
+
 1. Yleisvalikko (ei valittua kieltä)
 2. Valikko FI (kieli fi-FI)
 3. Valikko EN (kieli en-GB)
+
+Luo uudet valikot Valikot -> Valikoiden hallinta -> Lisää uusi valikko. 
+
+### 6. Valikoiden moduulit
+Mene Valikot -> Valikoiden hallinta -sivulle ja luo valikoille moduulit valitsemalla taulukon "Linkitetyt moduulit" -sarakkeesta "Lisää moduuli tälle valikkonimikkeelle". Moduulin luonnissa sille pitää antaa sijainti templatessa. Tähän kannattaa valita vaikka joku sivupalkin alue jotta valikot näkyvät loogisessa paikassa.
+
+### 7. Piilota yleisvalikko
+Mene Lisäosat -> Moduulien hallinta -sivulle piilota Yleisvalikko (yleensä nimeltään Main menu) näkyvistä painamalla taulukon Tila-sarakkeesta vihreää kuvaketta.
