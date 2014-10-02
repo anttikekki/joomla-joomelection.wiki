@@ -14,7 +14,7 @@ Lisäosat -> Kielten hallinta -> Sisällön kielet. Lisää asennettuja kielipak
 Lisäosat -> Liitännäisten hallinta. Etsi "Järjestelmä - Kielen suodatus" ja "Järjestelmä - Kielikoodi" ja ota ne käyttöön.
 
 ### 4. Aktivoi kielen vaihtaja julkiselle sivustolle
-Lisäosat -> Moduulien hallinta -> Sivusto. Lisää "Kielen vaihtaja" moduuli ja julkaise se.
+Lisäosat -> Moduulien hallinta -> Sivusto. Lisää "Kielen vaihtaja" moduuli ja julkaise se. Moduuli pitää lisätä templaten johonkin osioon että se näkyy sivustolla.
 
 ### 5. Luo valikot
 Oletuksena Joomlassa on valmiina yksi päävalikko. Monikielisyydessä tarvitaan yksi valikko per kieli ja sen lisäksi yleinen päävalikko jonka kieltä ei ole valittu. Eli jos kielinä on en-GB ja fi-FI niin valikoiksi tarvitaan:
@@ -26,7 +26,10 @@ Oletuksena Joomlassa on valmiina yksi päävalikko. Monikielisyydessä tarvitaan
 Luo uudet valikot Valikot -> Valikoiden hallinta -> Lisää uusi valikko. 
 
 ### 6. Valikoiden moduulit
-Mene Valikot -> Valikoiden hallinta -sivulle ja luo valikoille moduulit valitsemalla taulukon "Linkitetyt moduulit" -sarakkeesta "Lisää moduuli tälle valikkonimikkeelle". Moduulin luonnissa sille pitää antaa sijainti templatessa. Tähän kannattaa valita vaikka joku sivupalkin alue jotta valikot näkyvät loogisessa paikassa.
+Mene Valikot -> Valikoiden hallinta -sivulle ja luo valikoille moduulit valitsemalla taulukon "Linkitetyt moduulit" -sarakkeesta "Lisää moduuli tälle valikkonimikkeelle". Moduulin luonnissa sille pitää antaa kieli (Valikko FI kieli on fi-FI jne.) ja sijainti templatessa. Tähän kannattaa valita vaikka joku sivupalkin alue jotta valikot näkyvät loogisessa paikassa.
 
 ### 7. Piilota yleisvalikko
-Mene Lisäosat -> Moduulien hallinta -sivulle piilota Yleisvalikko (yleensä nimeltään Main menu) näkyvistä painamalla taulukon Tila-sarakkeesta vihreää kuvaketta.
+Mene Lisäosat -> Moduulien hallinta -sivulle piilota Yleisvalikko (yleensä nimeltään Main menu) näkyvistä painamalla taulukon Tila-sarakkeesta vihreää kuvaketta jolloin se muuttuu punaiseksi.
+
+### 8. Aseta jokaiseen valikkoon oletusvalinta
+Jokaisessa valikossa pitää olla oletusvalinta jotta monikielisyys toimii. Lisää linkki äänestyskomponenttiin jokaiseen valikkoon (Valikot -> Valikko FI/Valikko EN/Main menu) ja paina valikon hallinnassa Etusivu-sarakkeessa jotain riviä jotta se linkki tulee juuri sen valikon oletussivuksi.
