@@ -16,13 +16,14 @@ Asennuksen onnistuinen vaatii että luvussa 3 kuvattu vaadittava tekinen ympäri
 
 Mene Joomlan admistrator näkymään ja siellä Järjestelmä->Sivuston asetukset -valikkoon ja tee seuraavat asetukset:
 
-* Poista Käyttäjien hallinta -osiosta käyttäjien mahdollisuus rekisteröityä sivustolle. Tätä ei tarvita koska äänestäjät syötetään järjestelmään ylläpitäjän toimesta.
-* Aseta oikea aikavyöhyke (tätä käytetään vaalin aukiolon tarkastamiseen).
-* Aseta Palvelin-osioon sivuston lähettämien sähköpostien lähettäjäosoite ja lähettäjän nimi. Näitä tietoja käytetään jos lähetät tunnuksia äänestäjälle sähköpostilla äänestysjärjestelmän kautta.
-* Aseta Järjestelmä-kohdasta kirjautumisession elinkikä vähintään 30 minuuttiin. Muuten sessio saattaa vanhentua kesken äänestämisen jos äänestäjä haaveilee pitkään. 
+* Aseta oikea aikavyöhyke Palvelin-välilehdellä: Helsinki (tätä käytetään vaalin aukiolon tarkastamiseen).
+* Aseta Palvelin-välilehdellä sivuston lähettämien sähköpostien lähettäjäosoite. Näitä tietoja käytetään jos lähetät tunnuksia äänestäjälle sähköpostilla äänestysjärjestelmän kautta.
+* Aseta Järjestelmä-välilehdeltä kirjautumisession elinkikä vähintään 30 minuuttiin. Muuten sessio saattaa vanhentua kesken äänestämisen jos äänestäjä haaveilee pitkään.
+
+Mene Käyttäjät -> Käyttäjien hallinta -> Asetukset ja poista käyttäjien mahdollisuus rekisteröityä sivustolle. Tätä ei tarvita koska äänestäjät syötetään järjestelmään ylläpitäjän toimesta.
 
 ## 4.3 Äänestysjärjestelmän asennus
 
-* Asenna Äänestysjärjestelmä zip-paketista saman asennusnäkymän kautta kuin kielet osiossa 4.1. Äänestysjärjestelmäkomponentin voit ladata sen [kotisivuilta](https://github.com/anttikekki/joomla-joomelection/)
+* Asenna Äänestysjärjestelmä menemällä Lisäosat -> Lisäosien hallinta -> Asenna URL-osoitteesta. Syötä kenttään uusimman version latasulinkki äänestysjärjestelmän [kotisivuilta](https://github.com/anttikekki/joomla-joomelection/), esim. _https://github.com/anttikekki/joomla-joomelection/archive/2.1.zip_
 * Luo sivupalkkiin linkki äänestysjärjestelmään Valikot->Main menu -näkymässä. Linkitä se Joomelection -nimiseen näkymään. Lue myös ohjeet moniekielisyyden tuen lisäämiseen sivustolle: [[Monikielisyyden tuki]].
-* Varmista että Login form -moduuli näkyy sivupalkissa (oletus Joomlassa). Login näkymän otsikkoa, tekstiä ja kuvaa voi muuttaa Lisäosat -> Moduulien hallinta -valikossa.
+* Varmista että Login form -moduuli näkyy sivupalkissa (oletus Joomlassa). Login lomakkeen asetuksia voi muuttaa Lisäosat -> Moduulien hallinta -valikossa.
