@@ -24,6 +24,6 @@ Mene Käyttäjät -> Käyttäjien hallinta -> Asetukset ja poista käyttäjien m
 
 ## 4.3 Äänestysjärjestelmän asennus
 
-* Asenna Äänestysjärjestelmä menemällä Lisäosat -> Lisäosien hallinta -> Asenna URL-osoitteesta. Syötä kenttään uusimman version latasulinkki äänestysjärjestelmän [kotisivuilta](https://github.com/anttikekki/joomla-joomelection/), esim. _https://github.com/anttikekki/joomla-joomelection/archive/2.1.zip_
+* Asenna Äänestysjärjestelmä menemällä Lisäosat -> Lisäosien hallinta -> Asenna URL-osoitteesta. Syötä kenttään uusimman version latasulinkki äänestysjärjestelmän [kotisivuilta](https://github.com/anttikekki/joomla-joomelection/), esim. _https://github.com/anttikekki/joomla-joomelection/archive/2.1.4.zip_
 * Luo sivupalkkiin linkki äänestysjärjestelmään Valikot->Main menu -näkymässä. Linkitä se Joomelection -nimiseen näkymään. Lue myös ohjeet moniekielisyyden tuen lisäämiseen sivustolle: [[Monikielisyyden tuki]].
 * Varmista että Login form -moduuli näkyy sivupalkissa (oletus Joomlassa). Login lomakkeen asetuksia voi muuttaa Lisäosat -> Moduulien hallinta -valikossa.
